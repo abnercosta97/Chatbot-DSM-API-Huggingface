@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot DSM - FATEC</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <h1>Chatbot DSM</h1>
+                </div>
+                <div class="subtitle">
+                    <p>FATEC - Desenvolvimento de Software Multiplataforma</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            <div class="chat-header">
+                <div class="chat-info">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Assistente Virtual DSM</span>
+                </div>
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span>Online</span>
+                </div>
+            </div>
+
+            <!-- Messages Area -->
+            <div class="messages" id="messages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <div class="message-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-bubble">
+                            <p>Olá! Sou o assistente virtual do curso de DSM da FATEC. Posso ajudar com informações sobre o curso, vestibular, duração e muito mais. Como posso ajudar você hoje?</p>
+                        </div>
+                    </div>
+                    <div class="message-time">Agora</div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-container">
+                    <input 
+                        type="text" 
+                        id="message-input" 
+                        placeholder="Digite sua mensagem..." 
+                        autocomplete="off"
+                    >
+                    <button id="send-button">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="suggestions">
+                    <span>Tente perguntar:</span>
+                    <div class="suggestion-chips">
+                        <button class="suggestion-chip" data-message="O que é DSM?">O que é DSM?</button>
+                        <button class="suggestion-chip" data-message="Como faço o vestibular?">Como faço o vestibular?</button>
+                        <button class="suggestion-chip" data-message="Quanto tempo dura o curso?">Duração do curso</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 FATEC - Desenvolvimento de Software Multiplataforma</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
